@@ -15,3 +15,17 @@ gitfix | gitignore파일 수정에 대한 커밋
 script| package.json 변경시 커밋(npm 설치 등)
 comment| 해당 파일의 주석 추가 / 변경 시 커밋
 init | 프로젝트 생성 시 커밋
+
+## Code Convention
+ID | 규칙
+-- | --
+클래스 | PascalCase
+인터페이스 | PascalCase
+열거형 | PascalCase
+메서드 | PascalCase
+프로퍼티 | PascalCase
+전역변수 | PascalCase
+지역변수 | PascalCase
+상수 | PascalCase
+
+
